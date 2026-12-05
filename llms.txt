@@ -1,0 +1,9 @@
+# /Diva's beauty salon by Yasmeen/
+
+Canonical Origin: https://haseeb-demo.github.io/diva-s-beauty-salon-by-yasmeen
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/diva-s-beauty-salon-by-yasmeen/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/diva-s-beauty-salon-by-yasmeen/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/diva-s-beauty-salon-by-yasmeen/robots.txt): Crawler rules and permissions.
